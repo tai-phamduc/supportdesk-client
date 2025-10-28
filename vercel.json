@@ -1,5 +1,6 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://supportdesk-api.vercel.app/api/:path*" }
+    { "source": "/api/:path*", "destination": "https://supportdesk2.vercel.app/api/:path*" }
+    
   ]
 }

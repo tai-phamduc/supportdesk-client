@@ -30,7 +30,7 @@ const FormNewTicket = () => {
   async function onSubmit(e) {
     e.preventDefault()
     try {
-      const url = "https://supportdesk2.vercel.app/api/tickets"
+      const url = "/api/tickets"
       const body = {product, description }
       const config = {
         headers: {

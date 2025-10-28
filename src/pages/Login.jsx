@@ -36,7 +36,7 @@ const Login = () => {
     async function loginUser(email, password) {
       try {
         dispatchAuth({type: "START_LOADING"})
-        const response = await axios.post('https://supportdesk2.vercel.app/api/users/login', {
+        const response = await axios.post('/api/users/login', {
           email,
           password
         }, {

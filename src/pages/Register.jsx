@@ -46,7 +46,7 @@ const Register = () => {
     dispatchAuth({type: "START_LOADING"})
     async function registerUser(name, email, password) {
       try {
-        const response = await axios.post('https://supportdesk2.vercel.app/api/users', {
+        const response = await axios.post('/api/users', {
           name,
           email,
           password
