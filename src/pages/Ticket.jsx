@@ -23,7 +23,7 @@ const Ticket = () => {
   useEffect(() => {
     async function fetchTicketById(id) {
       try {
-        const url = `/api/tickets/${id}`
+        const url = `https://supportdesk2.vercel.app/api/tickets/${id}`
         const config = {
           headers: {
             "Authorization": `Bearer ${auth.user.token}`
@@ -76,7 +76,7 @@ const Ticket = () => {
 
   function onClick() {
     async function closeTicket() {
-      const url = `/api/tickets/${id}`
+      const url = `https://supportdesk2.vercel.app/api/tickets/${id}`
       const body = { status: "closed" }
       const config = {
         headers: {
@@ -107,7 +107,7 @@ const Ticket = () => {
     // fetch api to create a new note
     async function fetchCreateNewNote() {
       try {
-        const url = `/api/tickets/${id}/notes`
+        const url = `https://supportdesk2.vercel.app/api/tickets/${id}/notes`
         const body = { text }
         const config = {
           headers: {

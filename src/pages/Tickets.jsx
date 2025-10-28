@@ -14,7 +14,7 @@ const Tickets = () => {
   useEffect(() => {
     // fetch the tickets from the database
     async function fetchTickets() {
-      const url = "/api/tickets"
+      const url = "https://supportdesk2.vercel.app/api/tickets"
       const config = {
         headers: {
           "Authorization": `Bearer ${auth.user.token}`
